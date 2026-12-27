@@ -80,9 +80,36 @@ Object recognition
 Surveillance systems
 Computer vision applications
 Image analysis
-Author
 
-Rithik Suryawanshi
+
+## Detection Results
+
+YOLOv5 detects objects in images and displays bounding boxes with confidence scores.
+
+### Sample Detection Output
+
+![YOLOv5 Detection Result](screenshots/detection-result.jpg)
+
+### Detected Objects
+
+- Persons: 2
+- Bicycle: 1
+- Buses: 2
+- Traffic Light: 1
+
+### Model Information
+
+- Model: YOLOv5s
+- Framework: PyTorch
+- Input: Image
+- Device: CPU
+
+
+
+
+Author :
+
+ Suryawanshi Rithik Rajendra
 
 GitHub: https://github.com/rithik055
 
