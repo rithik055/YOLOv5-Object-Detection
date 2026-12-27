@@ -1,5 +1,14 @@
 YOLOv5 Object Detection
 
+
+![Python](https://img.shields.io/badge/Python-3.9-blue?logo=python)
+![PyTorch](https://img.shields.io/badge/PyTorch-Deep_Learning-orange?logo=pytorch)
+![YOLOv5](https://img.shields.io/badge/YOLOv5-Object_Detection-green)
+![OpenCV](https://img.shields.io/badge/OpenCV-Computer_Vision-blue?logo=opencv)
+![License](https://img.shields.io/badge/License-GPL--3.0-red)
+
+
+
 An object detection project using YOLOv5, Python, PyTorch, and OpenCV to identify and locate objects in images.
 
 About the Project
