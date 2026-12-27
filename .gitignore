@@ -279,3 +279,13 @@ com_crashlytics_export_strings.xml
 crashlytics.properties
 crashlytics-build.properties
 fabric.properties
+*.pt
+*.onnx
+*.engine
+runs/
+__pycache__/
+.DS_Store
+.venv/
+venv/
+.env
+*.save
